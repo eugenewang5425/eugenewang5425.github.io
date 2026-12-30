@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eugene Wang · GIS 与机器人 · 个人主页</title>
-  <meta name="description" content="Eugene Wang 的项目与研究记录，涵盖 GIS、遥感、机器人感知、双足步态仿真和实机测试。" />
+  <meta name="description" content="Eugene Wang 的作品集，涵盖双足机器人、空间感知、遥感制图与城市出行分析。" />
   <meta name="author" content="Eugene Wang" />
   <meta name="theme-color" content="#fbf8f4" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#15161a" media="(prefers-color-scheme: dark)" />
@@ -33,7 +33,6 @@
       <a class="nav-link" href="#about">About</a>
       <a class="nav-link" href="#research">Research</a>
       <a class="nav-link" href="#projects">Projects</a>
-      <a class="nav-link" href="#now">Now</a>
       <a class="nav-link" href="#contact">Contact</a>
     </nav>
     <span class="nav-progress" id="nav-progress" aria-hidden="true"></span>
@@ -44,54 +43,53 @@
     <section class="hero" id="top">
       <h1 class="name">Eugene Wang</h1>
       <p class="tagline"><strong>机器人感知与控制 · GIS 与遥感</strong></p>
-      <p class="intro">我在做一台双足小恐龙，研究尾巴如何影响迈步、换重和停车。</p>
+      <p class="intro">我给同一双腿设计了三种机身，研究尾巴如何影响双足机器人的速度与平衡。</p>
       <figure class="md-stage">
         <video id="md-walk" muted loop playsinline preload="none" poster="pier-walk.webp" width="1584" height="616" aria-label="三台红色 MicroDinosaur 沿海边木栈桥行走，MuJoCo 仿真步态经重定时后用 Blender 渲染" aria-describedby="md-summary">
           <source src="pier-walk.mp4" type="video/mp4">
         </video>
         <figcaption id="md-summary">
-          <div><a href="https://github.com/eugenewang5425/MicroDinosaur">MicroDinosaur ↗</a> <span>2.1 无尾　2.2 短尾　2.0 长尾</span></div>
+          <div><a href="https://github.com/eugenewang5425/MicroDinosaur">MicroDinosaur ↗</a> <span>无尾　短尾　长尾</span></div>
           <div class="render-label">MuJoCo · Blender <button id="md-toggle" type="button" hidden>播放</button></div>
         </figcaption>
       </figure>
       <div class="cta">
-        <a class="btn" href="https://github.com/eugenewang5425/MicroDinosaur/releases">下载项目</a>
-        <a class="btn ghost" href="https://github.com/eugenewang5425">GitHub Profile</a>
-        <a class="btn ghost" href="mailto:eugenewa@outlook.com">Email Me</a>
+        <a class="btn" href="https://github.com/eugenewang5425/MicroDinosaur">查看 MicroDinosaur</a>
+        <a class="btn ghost" href="https://github.com/eugenewang5425">GitHub</a>
+        <a class="btn ghost" href="mailto:eugenewa@outlook.com">Email</a>
       </div>
     </section>
 
     <section class="card" id="about">
       <h2><span class="sec-num">01</span>About · 关于</h2>
-      <p>东北林业大学地理信息科学专业，2026 年毕业。</p>
-      <p class="line">B.S. in Geographic Information Science, Northeast Forestry University.</p>
+      <p>我毕业于东北林业大学地理信息科学专业。过去用卫星影像绘制土地覆盖图，现在研究机器人如何感知环境、规划路径和保持平衡。</p>
+      <p class="line">B.S. in Geographic Information Science, Northeast Forestry University, 2026.</p>
     </section>
 
     <section class="card" id="research">
-      <h2><span class="sec-num">02</span>Research · 研究</h2>
-      <p>用遥感影像识别森林、农田、建筑等土地覆盖类型，并把结果做成地图。</p>
-      <p class="line"><a href="https://github.com/eugenewang5425/mssact-loveda">研究代码与记录 / Land-cover mapping ↗</a></p>
-    </section>
-
-    <section class="card" id="projects">
-      <h2><span class="sec-num">03</span>Projects · 项目</h2>
-      <div class="grid">
-        <article class="tile"><span class="tile-icon">🧠</span><strong><a href="https://github.com/eugenewang5425/embodied-ai-lab">embodied-ai-lab</a></strong><span>机器人导航和抓取的仿真实验与学习记录。 / Robot simulations</span><a href="https://github.com/eugenewang5425/embodied-ai-lab/blob/main/docs/73-so101-contact-feedback.md">仿真记录 / Simulation notes</a></article>
-        <article class="tile"><span class="tile-icon">🦖</span><strong><a href="https://github.com/eugenewang5425/MicroDinosaur">MicroDinosaur</a></strong><span>三种构型的可编辑装配、打印件和 MuJoCo 步态示例，以及长尾原型机的控制核心。</span><div class="md-links"><a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/mechanics-2.x">机械</a><a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/simulation-1.0">仿真</a><a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/control-1.1.0-preview.1">控制预览</a></div></article>
-        <a class="tile" href="https://github.com/eugenewang5425/mssact-loveda"><span class="tile-icon">🛰️</span><strong>mssact-loveda</strong><span>用遥感影像识别土地覆盖。 / Land-cover mapping</span></a>
-        <a class="tile" href="https://github.com/eugenewang5425/geoflow"><span class="tile-icon">🚕</span><strong>geoflow</strong><span>用出租车轨迹分析城市出行。 / Urban mobility</span></a>
-        <a class="tile" href="https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged"><span class="tile-icon">🐾</span><strong>clawd-on-desk</strong><span>为桌面宠物项目修复问题。 / Desktop pet fixes</span></a>
+      <h2><span class="sec-num">02</span>MicroDinosaur · 双足机器人</h2>
+      <div class="item">
+        <h3>仿真研究 · 什么样的机身走得更快？</h3>
+        <p>我在 MuJoCo 里模拟舵机的齿隙和弹性，分别优化三种机身的步态。在标称参数下，长尾比短尾步幅更大、速度更快。换用一组响应更快的传动参数后，短尾步频更高，行走速度反超长尾。</p>
+      </div>
+      <div class="item">
+        <h3>实机控制 · 从迈步到停稳</h3>
+        <p>我用躯干姿态和关节反馈控制长尾原型机的 17 个关节。原型机已能低速迈步，我正在改进减速时双脚之间的重心转移。</p>
       </div>
     </section>
 
-    <section class="card" id="now">
-      <h2><span class="sec-num">04</span>Now / Next · 阶段</h2>
-      <p>我给同一双腿装上无尾、短尾和长尾三种躯干，用 MuJoCo 模拟舵机的齿隙和弹性，观察机器人怎么把重量从一只脚移到另一只脚。</p>
-      <p>仿真里的长尾龙能走停，17 轴原型机在撤去前进指令时仍会后倒。我在<a href="https://github.com/eugenewang5425/MicroDinosaur#从仿真到原型机">对照两段录像</a>，结合姿态和关节反馈找出失去平衡的那一步。</p>
+    <section class="card" id="projects">
+      <h2><span class="sec-num">03</span>Selected work · 其他项目</h2>
+      <div class="grid">
+        <a class="tile" href="https://github.com/eugenewang5425/embodied-ai-lab"><strong>Embodied AI Lab</strong><span>让机器人在仿真中绕过障碍、在目标前停下，并让机械臂更稳地抓起方块。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/mssact-loveda"><strong>MSSACT-Net</strong><span>用多尺度注意力模型从遥感影像中分割森林、农田和建筑，生成土地覆盖图。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/geoflow"><strong>GeoFlow</strong><span>用 Hadoop 处理纽约出租车行程，在地图上呈现不同时段的出行热点。</span></a>
+      </div>
+      <p class="line">开源贡献 · <a href="https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged">clawd-on-desk</a> 桌面宠物功能修复</p>
     </section>
 
     <section class="card" id="contact">
-      <h2><span class="sec-num">05</span>Contact · 联系</h2>
+      <h2><span class="sec-num">04</span>Contact · 联系</h2>
       <div class="links">
         <a href="https://github.com/eugenewang5425">GitHub</a>
         <a href="mailto:eugenewa@outlook.com">Email</a>
@@ -144,9 +142,7 @@
     if (header.classList.contains('open') && !header.contains(e.target)) setOpen(false);
   });
 
-  /* scrolling is 100% native (html scroll-behavior:smooth + anchor links):
-     the browser owns cancel/retarget, so there is nothing to fight. We only
-     track input so the clicked-tab highlight hands back to the position rule. */
+  /* Clear the active anchor on manual scroll. */
   var scrollYNow = function () {
     return window.pageYOffset || document.documentElement.scrollTop;
   };
@@ -162,14 +158,7 @@
     if (e.key === ' ' || /^(Arrow|Page|Home|End)/.test(e.key)) releaseSpyOverride();
   }, { passive: true });
 
-  /* Nav clicks scroll INSTANTLY via JS (preventDefault). Native fragment
-     scrolling is animated on Chrome 151/Windows and mis-lands by hundreds
-     of px (reproduced: click Now while clamped at page bottom -> the page
-     flies ~350px up instead of staying put), and alternating Now/Contact
-     then bounces the page between their two clamped anchors. An instant
-     jump has no animation to mis-target: rapid clicks just re-jump and
-     the last one wins. pushState keeps the URL (and back-button history)
-     without re-triggering the native scroll. */
+  /* Keep fragment navigation and scroll highlighting in sync. */
   var anchors = Array.prototype.slice.call(header.querySelectorAll('a[href^="#"]'));
   function anchorScrollTop(el) {
     var pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
@@ -196,7 +185,7 @@
      At the page end the sections can't all reach the nav line, so the
      topmost section below the nav wins there. Clicked sections take
      priority (spyOverride) until the user scrolls manually. */
-  var ids = ['about', 'research', 'projects', 'now', 'contact'];
+  var ids = ['about', 'research', 'projects', 'contact'];
   var map = {};
   links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
   var spyEls = ids.map(function (id) { return document.getElementById(id); });
@@ -208,14 +197,7 @@
       if (on) { a.setAttribute('aria-current', 'true'); } else { a.removeAttribute('aria-current'); }
     });
   }
-  /* position spy with DIRECTIONAL HYSTERESIS: a boundary only flips
-     once the scan point is clearly past it (16px dead band, wider than
-     the ±15px wander real trackpads produce), and direction is tracked
-     from the previous position.
-     Page end: the LAST section wins within 120px of the bottom and
-     keeps winning until you are >240px away — the keep rule checks
-     distance only, never direction (a direction-qualified keep re-opens
-     a flap hole at 121-240px that real ±8px oscillation exploits). */
+  /* Hysteresis keeps navigation stable near section edges. */
   var spyLast = null;
   var spyLastY = null;
   function currentActiveId() {
