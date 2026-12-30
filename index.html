@@ -43,13 +43,13 @@
     <section class="hero" id="top">
       <h1 class="name">Eugene Wang</h1>
       <p class="tagline"><strong>机器人感知与控制 · GIS 与遥感</strong></p>
-      <p class="intro">我给同一双腿设计了三种机身，研究尾巴如何影响双足机器人的速度与平衡。</p>
+      <p class="intro">我把仿真里的双足小恐龙做成了实物，也用它研究尾巴对行走速度的影响。</p>
       <figure class="md-stage">
         <video id="md-walk" muted loop playsinline preload="none" poster="pier-walk.webp" width="1584" height="616" aria-label="三台红色 MicroDinosaur 沿海边木栈桥行走，MuJoCo 仿真步态经重定时后用 Blender 渲染" aria-describedby="md-summary">
           <source src="pier-walk.mp4" type="video/mp4">
         </video>
         <figcaption id="md-summary">
-          <div><a href="https://github.com/eugenewang5425/MicroDinosaur">MicroDinosaur ↗</a> <span>无尾　短尾　长尾</span></div>
+          <div><a href="https://github.com/eugenewang5425/MicroDinosaur">🦖 MicroDinosaur ↗</a> <span>无尾　短尾　长尾</span></div>
           <div class="render-label">MuJoCo · Blender <button id="md-toggle" type="button" hidden>播放</button></div>
         </figcaption>
       </figure>
@@ -70,22 +70,22 @@
       <h2><span class="sec-num">02</span>MicroDinosaur · 双足机器人</h2>
       <div class="item">
         <h3>仿真研究 · 什么样的机身走得更快？</h3>
-        <p>我在 MuJoCo 里模拟舵机的齿隙和弹性，分别优化三种机身的步态。在标称参数下，长尾比短尾步幅更大、速度更快。换用一组响应更快的传动参数后，短尾步频更高，行走速度反超长尾。</p>
+        <p>我在 MuJoCo 里为三种机身分别优化步态，探索持续行走的速度上限。使用标称舵机参数时，长尾迈得更远、走得更快。换用响应更快的一组参数后，短尾靠更高的步频反超。</p>
       </div>
       <div class="item">
-        <h3>实机控制 · 从迈步到停稳</h3>
-        <p>我用躯干姿态和关节反馈控制长尾原型机的 17 个关节。原型机已能低速迈步，我正在改进减速时双脚之间的重心转移。</p>
+        <h3>实机控制 · 让原型机迈步</h3>
+        <p>我用 3D 打印的骨架和 17 个舵机搭起长尾原型机。控制器结合躯干姿态和关节反馈，让它在地面低速迈步。头部和躯干的两颗惯性传感器也已接入板载计算机。</p>
       </div>
     </section>
 
     <section class="card" id="projects">
       <h2><span class="sec-num">03</span>Selected work · 其他项目</h2>
       <div class="grid">
-        <a class="tile" href="https://github.com/eugenewang5425/embodied-ai-lab"><strong>Embodied AI Lab</strong><span>让机器人在仿真中绕过障碍、在目标前停下，并让机械臂更稳地抓起方块。</span></a>
-        <a class="tile" href="https://github.com/eugenewang5425/mssact-loveda"><strong>MSSACT-Net</strong><span>用多尺度注意力模型从遥感影像中分割森林、农田和建筑，生成土地覆盖图。</span></a>
-        <a class="tile" href="https://github.com/eugenewang5425/geoflow"><strong>GeoFlow</strong><span>用 Hadoop 处理纽约出租车行程，在地图上呈现不同时段的出行热点。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/embodied-ai-lab"><span class="tile-icon" aria-hidden="true">🧠</span><strong>Embodied AI Lab</strong><span>把机身尺寸和刹车距离纳入避障规划，再用夹爪接触面校准抓取位置。两项任务都在仿真中验证。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/mssact-loveda"><span class="tile-icon" aria-hidden="true">🛰️</span><strong>MSSACT-Net</strong><span>用多尺度注意力模型生成土地覆盖图，比较地物边界与内部的分类误差，分析标注质量对评价的影响。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/geoflow"><span class="tile-icon" aria-hidden="true">🚕</span><strong>GeoFlow</strong><span>用 Hadoop 处理纽约出租车行程，在三维地图上展示客流，并结合天气和日历预测分区用车需求。</span></a>
       </div>
-      <p class="line">开源贡献 · <a href="https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged">clawd-on-desk</a> 桌面宠物功能修复</p>
+      <p class="line">🐾 开源贡献 · <a href="https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged">clawd-on-desk</a> 桌面宠物交互修复</p>
     </section>
 
     <section class="card" id="contact">
@@ -93,8 +93,8 @@
       <div class="links">
         <a href="https://github.com/eugenewang5425">GitHub</a>
         <a href="mailto:eugenewa@outlook.com">Email</a>
-        <a href="https://space.bilibili.com/454743343">Bilibili · 打油的大佑</a>
-        <a href="https://www.xiaohongshu.com/user/profile/64fee0620000000006033a0c">小红书 · 5872334760</a>
+        <a href="https://space.bilibili.com/454743343">Bilibili</a>
+        <a href="https://www.xiaohongshu.com/user/profile/64fee0620000000006033a0c">小红书</a>
       </div>
     </section>
 
