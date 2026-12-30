@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eugene Wang · GIS 与机器人 · 个人主页</title>
-  <meta name="description" content="Eugene Wang 的作品集，涵盖双足机器人、空间感知、遥感制图与城市出行分析。" />
+  <meta name="description" content="Eugene Wang 的个人主页，主要研究方向为机器人感知与运动控制，项目涉及双足机器人、遥感影像分割与城市出行分析。" />
   <meta name="author" content="Eugene Wang" />
   <meta name="theme-color" content="#fbf8f4" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#15161a" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://eugenewang5425.github.io/" />
   <meta property="og:title" content="Eugene Wang · GIS 与机器人" />
-  <meta property="og:description" content="MicroDinosaur 的三种构型、MuJoCo 步态仿真与 17 轴原型机，以及我的遥感和机器人感知项目。" />
+  <meta property="og:description" content="MicroDinosaur 双足机器人机构设计、仿真强化学习与实机控制，以及机器人感知、遥感和地理信息科学相关项目。" />
   <meta property="og:image" content="https://eugenewang5425.github.io/pier-walk.webp" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://eugenewang5425.github.io/" />
@@ -42,8 +42,8 @@
 
     <section class="hero" id="top">
       <h1 class="name">Eugene Wang</h1>
-      <p class="tagline"><strong>机器人感知与控制 · GIS 与遥感</strong></p>
-      <p class="intro">我把仿真里的双足小恐龙做成了实物，也用它研究尾巴对行走速度的影响。</p>
+      <p class="tagline"><strong>机器人感知与运动控制 · GIS 与遥感</strong></p>
+      <p class="intro">目前主要研究双足机器人的机构设计、步态学习与实机控制。</p>
       <figure class="md-stage">
         <video id="md-walk" muted loop playsinline preload="none" poster="pier-walk.webp" width="1584" height="616" aria-label="三台红色 MicroDinosaur 沿海边木栈桥行走，MuJoCo 仿真步态经重定时后用 Blender 渲染" aria-describedby="md-summary">
           <source src="pier-walk.mp4" type="video/mp4">
@@ -62,30 +62,31 @@
 
     <section class="card" id="about">
       <h2><span class="sec-num">01</span>About · 关于</h2>
-      <p>我毕业于东北林业大学地理信息科学专业。过去用卫星影像绘制土地覆盖图，现在研究机器人如何感知环境、规划路径和保持平衡。</p>
+      <p>本科毕业于东北林业大学地理信息科学专业。此前的工作主要涉及遥感影像分割与城市出行分析，现关注机器人对周围环境的感知及运动规划。</p>
       <p class="line">B.S. in Geographic Information Science, Northeast Forestry University, 2026.</p>
     </section>
 
     <section class="card" id="research">
       <h2><span class="sec-num">02</span>MicroDinosaur · 双足机器人</h2>
+      <p>基于 Microduck 二次开发的小型双足机器人，涉及机械结构设计、舵机动力学建模、强化学习与实机运动控制。目前已完成长尾、短尾及无尾三种构型的设计。</p>
       <div class="item">
-        <h3>仿真研究 · 什么样的机身走得更快？</h3>
-        <p>我在 MuJoCo 里为三种机身分别优化步态，探索持续行走的速度上限。使用标称舵机参数时，长尾迈得更远、走得更快。换用响应更快的一组参数后，短尾靠更高的步频反超。</p>
+        <h3>仿真研究</h3>
+        <p>在 MuJoCo 中分别训练三种构型的步态，研究舵机力矩和响应速度对持续行走速度上限的影响。采用标称参数时，长尾构型步幅更大，行走速度更快。提高舵机响应速度后，短尾构型凭借更高的步频超过了长尾构型。</p>
       </div>
       <div class="item">
-        <h3>实机控制 · 让原型机迈步</h3>
-        <p>我用 3D 打印的骨架和 17 个舵机搭起长尾原型机。控制器结合躯干姿态和关节反馈，让它在地面低速迈步。头部和躯干的两颗惯性传感器也已接入板载计算机。</p>
+        <h3>实机控制</h3>
+        <p>根据 S288 舵机的实测数据标定动力学模型，用于步态训练与实机迁移。长尾原型机采用双总线控制 17 个关节，结合躯干姿态和关节反馈，已实现低速迈步。</p>
       </div>
     </section>
 
     <section class="card" id="projects">
       <h2><span class="sec-num">03</span>Selected work · 其他项目</h2>
       <div class="grid">
-        <a class="tile" href="https://github.com/eugenewang5425/embodied-ai-lab"><span class="tile-icon" aria-hidden="true">🧠</span><strong>Embodied AI Lab</strong><span>把机身尺寸和刹车距离纳入避障规划，再用夹爪接触面校准抓取位置。两项任务都在仿真中验证。</span></a>
-        <a class="tile" href="https://github.com/eugenewang5425/mssact-loveda"><span class="tile-icon" aria-hidden="true">🛰️</span><strong>MSSACT-Net</strong><span>用多尺度注意力模型生成土地覆盖图，比较地物边界与内部的分类误差，分析标注质量对评价的影响。</span></a>
-        <a class="tile" href="https://github.com/eugenewang5425/geoflow"><span class="tile-icon" aria-hidden="true">🚕</span><strong>GeoFlow</strong><span>用 Hadoop 处理纽约出租车行程，在三维地图上展示客流，并结合天气和日历预测分区用车需求。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/embodied-ai-lab"><span class="tile-icon" aria-hidden="true">🧠</span><strong>Embodied AI Lab</strong><span>机器人导航与抓取仿真。结合单目深度估计和测距信息进行避障，根据夹爪接触位置校准抓取中心。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/mssact-loveda"><span class="tile-icon" aria-hidden="true">🛰️</span><strong>MSSACT-Net</strong><span>基于多尺度自注意力的遥感影像语义分割。在 LoveDA 数据集上分析边界标注对分割精度评价的影响。</span></a>
+        <a class="tile" href="https://github.com/eugenewang5425/geoflow"><span class="tile-icon" aria-hidden="true">🚕</span><strong>GeoFlow</strong><span>纽约市出租车出行时空分析。基于 Hadoop 统计分区客流，以三维地图展示出行规律，利用 LightGBM 预测用车需求。</span></a>
       </div>
-      <p class="line">🐾 开源贡献 · <a href="https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged">clawd-on-desk</a> 桌面宠物交互修复</p>
+      <p class="line">🐾 开源贡献 · <a href="https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged">clawd-on-desk</a> 修复桌宠拖拽卡顿及主题下载期间的悬停交互问题</p>
     </section>
 
     <section class="card" id="contact">
