@@ -10,7 +10,8 @@
   <meta name="theme-color" content="#15161a" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://eugenewang5425.github.io/" />
   <meta property="og:title" content="Eugene Wang · GIS 与机器人" />
-  <meta property="og:description" content="从遥感制图到机器人感知与控制，记录 MicroDinosaur 的步态仿真和实机调试。" />
+  <meta property="og:description" content="MicroDinosaur 的三种构型、MuJoCo 步态仿真与 17 轴原型机，以及我的遥感和机器人感知项目。" />
+  <meta property="og:image" content="https://eugenewang5425.github.io/poster.webp" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://eugenewang5425.github.io/" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#127757;</text></svg>" />
@@ -42,10 +43,20 @@
 
     <section class="hero" id="top">
       <h1 class="name">Eugene Wang</h1>
-      <p class="tagline"><strong>GIS · 遥感 · 机器人</strong></p>
-      <p class="intro">我从 GIS 和遥感转向机器人感知与控制，最近在调试一台小型双足恐龙机器人。</p>
+      <p class="tagline"><strong>机器人感知与控制 · GIS 与遥感</strong></p>
+      <p class="intro">我在做一台双足小恐龙，研究尾巴如何影响迈步、换重和停车。</p>
+      <figure class="md-stage">
+        <video id="md-walk" muted loop playsinline preload="none" poster="poster.webp" width="1584" height="616" aria-label="三种 MicroDinosaur 的仿真步态，由 Blender 渲染" aria-describedby="md-summary">
+          <source src="microdinosaur.mp4" type="video/mp4">
+        </video>
+        <figcaption id="md-summary">
+          <div><a href="https://github.com/eugenewang5425/MicroDinosaur">MicroDinosaur ↗</a> <span>2.1 无尾　2.2 短尾　2.0 长尾</span></div>
+          <div class="render-label">MuJoCo · Blender <button id="md-toggle" type="button" hidden>播放</button></div>
+        </figcaption>
+      </figure>
       <div class="cta">
-        <a class="btn" href="https://github.com/eugenewang5425">GitHub Profile</a>
+        <a class="btn" href="https://github.com/eugenewang5425/MicroDinosaur/releases">下载项目</a>
+        <a class="btn ghost" href="https://github.com/eugenewang5425">GitHub Profile</a>
         <a class="btn ghost" href="mailto:eugenewa@outlook.com">Email Me</a>
       </div>
     </section>
@@ -66,7 +77,7 @@
       <h2><span class="sec-num">03</span>Projects · 项目</h2>
       <div class="grid">
         <article class="tile"><span class="tile-icon">🧠</span><strong><a href="https://github.com/eugenewang5425/embodied-ai-lab">embodied-ai-lab</a></strong><span>机器人导航和抓取的仿真实验与学习记录。 / Robot simulations</span><a href="https://github.com/eugenewang5425/embodied-ai-lab/blob/main/docs/73-so101-contact-feedback.md">仿真记录 / Simulation notes</a></article>
-        <article class="tile"><span class="tile-icon">🦖</span><strong><a href="https://github.com/eugenewang5425/MicroDinosaur">MicroDinosaur</a></strong><span>仿真对比三种构型的步态，在长尾原型机上测试起步和停车。 / Biped gait simulation and hardware tests</span><a href="https://github.com/eugenewang5425/MicroDinosaur/blob/main/results/README.md">走停对照 / Walk–stop tests</a></article>
+        <article class="tile"><span class="tile-icon">🦖</span><strong><a href="https://github.com/eugenewang5425/MicroDinosaur">MicroDinosaur</a></strong><span>三种构型的可编辑装配、打印件和 MuJoCo 步态示例，以及长尾原型机的控制核心。</span><div class="md-links"><a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/mechanics-2.x">机械</a><a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/simulation-1.0">仿真</a><a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/control-1.1.0-preview.1">控制预览</a></div></article>
         <a class="tile" href="https://github.com/eugenewang5425/mssact-loveda"><span class="tile-icon">🛰️</span><strong>mssact-loveda</strong><span>用遥感影像识别土地覆盖。 / Land-cover mapping</span></a>
         <a class="tile" href="https://github.com/eugenewang5425/geoflow"><span class="tile-icon">🚕</span><strong>geoflow</strong><span>用出租车轨迹分析城市出行。 / Urban mobility</span></a>
         <a class="tile" href="https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged"><span class="tile-icon">🐾</span><strong>clawd-on-desk</strong><span>为桌面宠物项目修复问题。 / Desktop pet fixes</span></a>
@@ -75,8 +86,8 @@
 
     <section class="card" id="now">
       <h2><span class="sec-num">04</span>Now / Next · 阶段</h2>
-      <p>我在 MuJoCo 里比较三种躯干和尾巴设计，观察机器人左右脚交替承重、前进和停稳的过程。</p>
-      <p>长尾原型机在前进指令归零时向后倒了。接下来我会对照姿态和关节反馈，找出它从哪一步开始失去平衡。</p>
+      <p>我给同一双腿装上无尾、短尾和长尾三种躯干，用 MuJoCo 模拟舵机的齿隙和弹性，观察机器人怎么把重量从一只脚移到另一只脚。</p>
+      <p>仿真里的长尾龙能走停，17 轴原型机在撤去前进指令时仍会后倒。我在<a href="https://github.com/eugenewang5425/MicroDinosaur#从仿真到原型机">对照两段录像</a>，结合姿态和关节反馈找出失去平衡的那一步。</p>
     </section>
 
     <section class="card" id="contact">
@@ -250,5 +261,24 @@
 })();
 </script>
 
+  <script>
+    (() => {
+      const clip = document.getElementById('md-walk')
+      const toggle = document.getElementById('md-toggle')
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)')
+      const sync = () => {
+        toggle.textContent = clip.paused ? '播放' : '暂停'
+        toggle.setAttribute('aria-label', toggle.textContent + '仿真步态')
+      }
+      const play = () => clip.play().catch(sync)
+      clip.addEventListener('play', sync)
+      clip.addEventListener('pause', sync)
+      toggle.addEventListener('click', () => clip.paused ? play() : clip.pause())
+      reduce.addEventListener('change', () => { if (reduce.matches) clip.pause() })
+      toggle.hidden = false
+      sync()
+      if (!reduce.matches && !navigator.connection?.saveData) play()
+    })()
+  </script>
 </body>
 </html>

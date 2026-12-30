@@ -217,3 +217,20 @@ footer em{color:var(--accent)}
 .tile strong a{color:inherit;text-decoration:none}
 .tile strong a:hover,.tile strong a:focus-visible{text-decoration:underline}
 article.tile > a{font-size:.88rem}
+
+/* MicroDinosaur project film */
+.md-stage{margin:1.6rem auto 0;border:1px solid var(--card-border);background:var(--card);border-radius:14px;overflow:hidden;text-align:left}
+.md-stage video{display:block;width:100%;height:auto;aspect-ratio:18/7;object-fit:cover}
+.md-stage figcaption,.render-label,.md-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.md-stage figcaption{justify-content:space-between;padding:11px 18px;color:var(--muted);font-size:.86rem}
+.md-stage figcaption span{margin-left:14px}
+.md-stage a,.md-links a{font-weight:600;color:var(--ink);text-underline-offset:4px}
+.render-label{font:12px var(--mono)}
+#md-toggle{border:1px solid var(--card-border);background:var(--bg);color:var(--ink);font:13px var(--sans);padding:5px 12px;border-radius:20px;cursor:pointer}
+#md-toggle:hover,#md-toggle:focus-visible{border-color:var(--accent)}
+.md-links{font-size:.88rem}
+@media(max-width:720px){
+ .md-stage figcaption{padding:12px 14px;gap:7px}
+ .md-stage figcaption span{display:block;margin:3px 0 0}
+ .render-label{width:100%;justify-content:space-between}
+}
